@@ -1,0 +1,23 @@
+# Git ignore file for Z1 project
+
+# Build directories
+build/
+bin/
+lib/*.so
+lib/*.so.*
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE files
+.vscode/
+.idea/
+
+# Local configuration or temp files
+*.log
+*.tmp
+config/savedArmStates.csv
+config/Traj_*.csv
